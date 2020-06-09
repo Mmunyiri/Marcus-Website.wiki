@@ -1,15 +1,15 @@
-### ## # ### # ## My Brag Sheet!!!
+* **My Brag Sheet!!!**
 
-### ## # ### # ## I live in East Brunswick
+*  **I live in East Brunswick**
 
-### ## # ### # ## I attend East Brunswick High School
+* **I attend East Brunswick High School**
 
-### ## # ### # ## I love Playing Sports, Reading and hanging out with family
+* **I love Playing Sports, Reading and hanging out with family**
 
 
-### ## # ### # ## My best quote:
+**My best quote:**
 
-### ## # ### # ## "Imagination is more important than knowledge."
-### ## # ### # ## Albert Einstein
+_ **"Imagination is more important than knowledge."**_
+ **Albert Einstein**
 
 
